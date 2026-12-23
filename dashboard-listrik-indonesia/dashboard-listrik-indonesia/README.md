@@ -1,18 +1,48 @@
 # Dashboard Listrik Indonesia 2000–2024
 
 ## Tujuan
-Menampilkan perkembangan produksi listrik Indonesia dan sumber energinya supaya mudah dipahami.
+Dashboard ini bertujuan untuk menyajikan informasi 
+mengenai perkembangan produksi listrik di Indonesia 
+serta komposisi sumber energinya secara informatif, 
+interaktif, dan mudah dipahami.
 
 ## Dataset
-[Our World in Data – energy-data](https://github.com/owid/energy-data). Data yang dipakai hanya Indonesia tahun 2000–2024: total produksi listrik dan produksi per sumber energi, dalam TWh.
+Dataset diperoleh dari Our World in Data (OWID) 
+Energy Data.
+
+Sumber: https://github.com/owid/energy-data
+
+Data yang digunakan mencakup produksi listrik Indonesia 
+periode 2000–2024 berdasarkan berbagai sumber energi 
+dalam satuan Terawatt-hour (TWh).
 
 ## Visualisasi
-- **Line chart:** tren total produksi listrik dibandingkan produksi dari batu bara.
-- **Bar chart:** perbandingan produksi tiap sumber energi pada tahun yang dipilih.
-- **Pie chart:** komposisi sumber listrik pada tahun yang dipilih (persentase muncul saat disentuh/di-hover).
+
+- **Line Chart:** Menampilkan tren total produksi 
+  listrik dan produksi listrik dari batu bara selama 
+  periode 2000–2024.
+
+- **Bar Chart:** Membandingkan jumlah produksi listrik 
+  berdasarkan sumber energi pada tahun yang dipilih.
+
+- **Pie Chart:** Menampilkan proporsi komposisi 
+  sumber energi listrik pada tahun yang dipilih.
+
+## Fitur
+- Filter tahun 2000–2024.
+- Visualisasi data interaktif.
+- Tampilan responsif pada desktop dan smartphone.
 
 ## Teknologi
-HTML, CSS, JavaScript, Chart.js, Vercel.
+- HTML
+- CSS
+- JavaScript
+- Chart.js
+- GitHub
+- Vercel
 
 ## Link Deployment
-(isi link Vercel di sini)
+https://visdatweb-dashboard-listrik-indones.vercel.app/
+
+## Tampilan Dashboard
+![Tampilan Dashboard](<Screenshot (642).png>)

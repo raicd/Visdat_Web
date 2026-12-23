@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dashboard Listrik Indonesia 2000–2024</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Listrik Indonesia, 2000–2024</h1>
+  <p>Dari mana listrik kita berasal dan bagaimana perubahannya.</p>
+  <label>Tahun untuk bar dan pie chart <select id="tahun"></select></label>
+</header>
+<main>
+  <section class="lebar"><h2>Tren produksi listrik</h2><div class="kanvas"><canvas id="line"></canvas></div></section>
+  <section><h2>Produksi per sumber energi</h2><div class="kanvas"><canvas id="bar"></canvas></div></section>
+  <section><h2>Komposisi sumber listrik</h2><div class="kanvas"><canvas id="pie"></canvas></div></section>
+</main>
+<footer>Sumber data: <a href="https://github.com/owid/energy-data">Our World in Data, energy-data</a></footer>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<script src="data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
